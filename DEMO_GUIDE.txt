@@ -1,0 +1,53 @@
+# DEMO RECORDING GUIDE: Decentralized Shared Expense Vault
+
+Follow these steps to record a professional-looking demo for your project.
+
+### 1. Preparation (Pre-recording)
+- Close all unnecessary folders and browser tabs.
+- Open **3 Terminal windows** (CMD or PowerShell).
+- Open **1 Browser window** (Chrome/Edge/Firefox) with 3 tabs ready.
+
+### 2. Setup (Execution)
+1. **Terminal 1**: Run `start_node1.bat` (or `python node.py --port 5000`)
+2. **Terminal 2**: Run `start_node2.bat` (or `python node.py --port 5001`)
+3. **Terminal 3**: Run `start_node3.bat` (or `python node.py --port 5002`)
+4. **Browser**:
+   - Tab 1: http://localhost:5000
+   - Tab 2: http://localhost:5001
+   - Tab 3: http://localhost:5002
+
+---
+
+### 3. Recording Script (The Demo)
+
+**STEP A: Intro (15 seconds)**
+- Start recording with the **Browser Tab 1** (Port 5000) visible.
+- Briefly explain: "This is a Decentralized Shared Expense Vault. We have 3 independent nodes acting as a group's financial ledger."
+
+**STEP B: Networking (15 seconds)**
+- Open a **4th Terminal** and run: `python demo.py`
+- Switch to the terminals and show them "talking" to each other (you'll see JSON logs flying by).
+- In the browser, refresh all 3 tabs to show they are now connected (Peers list will update).
+
+**STEP C: Transaction & Mining (30 seconds)**
+- The `demo.py` script will automatically add transactions.
+- Watch the **Browser Dashboard**. You will see:
+  - Balances updating in real-time.
+  - New **BLOCK cards** appearing at the top of the chain.
+- Point out how **Node 5000** mined Block #1, but **Node 5002** automatically updated to show the same block via Gossip broadcast.
+
+**STEP D: Verification (20 seconds)**
+- Switch between the 3 Browser Tabs.
+- **CRITICAL**: Show that the "Last Block Hash" and the "Full Chain" are **exactly the same** on all 3 nodes.
+- Point to the final balance sheet showing Alice, Bob, and Charlie's trip expenses.
+
+**STEP E: Outro (10 seconds)**
+- Close by showing the `chain_5000.json` file in VS Code (or Notepad) to prove data is stored locally on each node.
+- "The system is tamper-proof, decentralized, and fully synchronized."
+
+---
+
+### 4. Visual Tips for "WOW" Factor
+- Use a **Split Screen**: Put Terminal 1 and Browser Tab 1 side-by-side.
+- **Manual Mine (Optional)**: Click the "Mine Block" button on the UI manually to show immediate synchronization across tabs.
+- Highlight the **Outfit font** and **Dark Mode** UI — it makes the blockchain feel "premium."

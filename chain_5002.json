@@ -1,0 +1,217 @@
+[
+  {
+    "hash": "08ecd92beee1593bf81b9cd45a8b6be74e7e6c20f7e5b1f55b9e51a20b2f6429",
+    "index": 0,
+    "mined_by": "system",
+    "previous_hash": "0000000000000000000000000000000000000000000000000000000000000000",
+    "proof": 0,
+    "timestamp": "2026-02-23T00:00:00",
+    "transactions": []
+  },
+  {
+    "hash": "11d147d0b412a3adf68a3ff945fd0c54ad9653076aa026651f2644ffa9d12f1a",
+    "index": 1,
+    "mined_by": "http://localhost:5000",
+    "previous_hash": "08ecd92beee1593bf81b9cd45a8b6be74e7e6c20f7e5b1f55b9e51a20b2f6429",
+    "proof": 64372,
+    "timestamp": "2026-02-23T14:55:00.655064",
+    "transactions": [
+      {
+        "amount": 5000,
+        "member": "Alice",
+        "timestamp": "2026-02-23T14:54:54.342568",
+        "type": "deposit"
+      },
+      {
+        "amount": 3000,
+        "member": "Bob",
+        "timestamp": "2026-02-23T14:54:56.422176",
+        "type": "deposit"
+      },
+      {
+        "amount": 4000,
+        "member": "Charlie",
+        "timestamp": "2026-02-23T14:54:58.473673",
+        "type": "deposit"
+      }
+    ]
+  },
+  {
+    "hash": "1f730df76a697c9b56f87e45f295f4b9f0955b6d8d683ac46880797c19363c47",
+    "index": 2,
+    "mined_by": "http://localhost:5001",
+    "previous_hash": "11d147d0b412a3adf68a3ff945fd0c54ad9653076aa026651f2644ffa9d12f1a",
+    "proof": 38641,
+    "timestamp": "2026-02-23T14:55:11.981115",
+    "transactions": [
+      {
+        "description": "Group Dinner at Hotel Saravana Bhavan",
+        "paid_by": "Alice",
+        "split_among": [
+          "Alice",
+          "Bob",
+          "Charlie"
+        ],
+        "split_type": "equal",
+        "timestamp": "2026-02-23T14:55:07.817354",
+        "total_amount": 1200,
+        "type": "add_expense"
+      }
+    ]
+  },
+  {
+    "hash": "fd8c5f3a0052577f857a6dea6454750bc353f163ddd666fbba2de18b99272853",
+    "index": 3,
+    "mined_by": "http://localhost:5002",
+    "previous_hash": "1f730df76a697c9b56f87e45f295f4b9f0955b6d8d683ac46880797c19363c47",
+    "proof": 11776,
+    "timestamp": "2026-02-23T14:55:19.251534",
+    "transactions": [
+      {
+        "custom_shares": {
+          "Alice": 1000,
+          "Bob": 1000,
+          "Charlie": 1000
+        },
+        "description": "Hotel Stay \u2014 2 nights",
+        "paid_by": "Bob",
+        "split_among": [
+          "Alice",
+          "Bob",
+          "Charlie"
+        ],
+        "split_type": "custom",
+        "timestamp": "2026-02-23T14:55:09.870032",
+        "total_amount": 3000,
+        "type": "add_expense"
+      }
+    ]
+  },
+  {
+    "hash": "26ff77c3b87dfc5a795fdb627bc4fa279d547d82b6467ab57d95975bce0139c1",
+    "index": 4,
+    "mined_by": "http://localhost:5000",
+    "previous_hash": "fd8c5f3a0052577f857a6dea6454750bc353f163ddd666fbba2de18b99272853",
+    "proof": 114734,
+    "timestamp": "2026-02-23T14:55:32.815329",
+    "transactions": [
+      {
+        "amount": 400,
+        "from_member": "Charlie",
+        "timestamp": "2026-02-23T14:55:28.548751",
+        "to_member": "Alice",
+        "type": "settle"
+      },
+      {
+        "amount": 1000,
+        "from_member": "Alice",
+        "timestamp": "2026-02-23T14:55:30.613760",
+        "to_member": "Bob",
+        "type": "settle"
+      }
+    ]
+  },
+  {
+    "hash": "5801ee9737c9601ada040e609da9d07f83e237f5908d2d06b60dbc8734457c2e",
+    "index": 5,
+    "mined_by": "http://localhost:5000",
+    "previous_hash": "26ff77c3b87dfc5a795fdb627bc4fa279d547d82b6467ab57d95975bce0139c1",
+    "proof": 46849,
+    "timestamp": "2026-02-23T14:55:41.777036",
+    "transactions": [
+      {
+        "amount": 5000,
+        "member": "Alice",
+        "timestamp": "2026-02-23T14:55:35.509349",
+        "type": "deposit"
+      },
+      {
+        "amount": 3000,
+        "member": "Bob",
+        "timestamp": "2026-02-23T14:55:37.570055",
+        "type": "deposit"
+      },
+      {
+        "amount": 4000,
+        "member": "Charlie",
+        "timestamp": "2026-02-23T14:55:39.639889",
+        "type": "deposit"
+      }
+    ]
+  },
+  {
+    "hash": "3339c414bbc6ca4e91fde786da3ecf334a30aeefce5d13d1de7af69cbb3422d2",
+    "index": 6,
+    "mined_by": "http://localhost:5001",
+    "previous_hash": "5801ee9737c9601ada040e609da9d07f83e237f5908d2d06b60dbc8734457c2e",
+    "proof": 32003,
+    "timestamp": "2026-02-23T14:55:53.151883",
+    "transactions": [
+      {
+        "description": "Group Dinner at Hotel Saravana Bhavan",
+        "paid_by": "Alice",
+        "split_among": [
+          "Alice",
+          "Bob",
+          "Charlie"
+        ],
+        "split_type": "equal",
+        "timestamp": "2026-02-23T14:55:48.967629",
+        "total_amount": 1200,
+        "type": "add_expense"
+      }
+    ]
+  },
+  {
+    "index": 7,
+    "timestamp": "2026-02-23T14:56:00.376444",
+    "transactions": [
+      {
+        "type": "add_expense",
+        "description": "Hotel Stay \u2014 2 nights",
+        "total_amount": 3000,
+        "paid_by": "Bob",
+        "split_among": [
+          "Alice",
+          "Bob",
+          "Charlie"
+        ],
+        "split_type": "custom",
+        "custom_shares": {
+          "Alice": 1000,
+          "Bob": 1000,
+          "Charlie": 1000
+        },
+        "timestamp": "2026-02-23T14:55:51.030039"
+      }
+    ],
+    "proof": 23946,
+    "previous_hash": "3339c414bbc6ca4e91fde786da3ecf334a30aeefce5d13d1de7af69cbb3422d2",
+    "mined_by": "http://localhost:5002",
+    "hash": "a2cefe8d417ac8fcfe2092faf1ce8a8c89476cb9015b2200885f308aff237974"
+  },
+  {
+    "index": 8,
+    "timestamp": "2026-02-23T14:56:13.770684",
+    "transactions": [
+      {
+        "type": "settle",
+        "from_member": "Charlie",
+        "to_member": "Alice",
+        "amount": 400,
+        "timestamp": "2026-02-23T14:56:09.617555"
+      },
+      {
+        "type": "settle",
+        "from_member": "Alice",
+        "to_member": "Bob",
+        "amount": 1000,
+        "timestamp": "2026-02-23T14:56:11.693369"
+      }
+    ],
+    "proof": 3359,
+    "previous_hash": "a2cefe8d417ac8fcfe2092faf1ce8a8c89476cb9015b2200885f308aff237974",
+    "mined_by": "http://localhost:5000",
+    "hash": "f3362708ec4e9fa515b83c3665ee8e4a64681770d49e4f527800c1b21f6d7b03"
+  }
+]
